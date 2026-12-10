@@ -7,13 +7,20 @@
 <meta content="#101316" name="theme-color"/>
 <meta content="200 mapas mentales de Atención Prehospitalaria en 30 temas. Básico $5,90 USD y Pro $7,90 USD con manuales, videos y preguntas de autoevaluación." name="description"/>
 <title>200 Mapas Mentales APH | Básico $5,90 y Pro $7,90 | APH Visual</title>
-<!-- UTMify preservado de la página original. -->
-<script async="" data-utmify-prevent-subids="" defer="" src="https://cdn.utmify.com.br/scripts/utms/latest.js"></script>
-<!-- Pixel Meta original preservado. Confirma que este ID corresponda a tu cuenta. -->
+<!-- Meta Pixel Code -->
 <script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-fbq('init','26604759695800882');fbq('track','PageView');
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1361937619379132');
+fbq('track', 'PageView');
 </script>
+<!-- End Meta Pixel Code -->
 <style>
 :root{--bg:#101316;--panel:#1b2025;--panel2:#242b31;--line:#343d43;--white:#fff;--muted:#b0bac0;--red:#d63c3c;--red2:#f06464;--amber:#ffcf69;--teal:#61c4ae;--green:#57c491}
 *{box-sizing:border-box}
@@ -500,7 +507,7 @@ img, svg, video { max-width: 100%; }
 </style>
 </head>
 <body>
-<noscript><img alt="" height="1" src="https://www.facebook.com/tr?id=26604759695800882&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
+<noscript><img alt="" height="1" src="https://www.facebook.com/tr?id=1361937619379132&amp;ev=PageView&amp;noscript=1" style="display:none" width="1"/></noscript>
 <div aria-label="Precio promocional de hoy" class="topbar sale-topbar" role="note">200 MAPAS MENTALES DE APH · ACCESO DIGITAL</div>
 <main>
 <section class="hero" id="inicio"><div class="wrap">
@@ -648,8 +655,7 @@ img, svg, video { max-width: 100%; }
 </div>
 </dialog>
 <script>
-// Enlaces de checkout reales directamente en href. UTMify puede procesar
-// los enlaces sin redirecciones JS ni preventDefault.
+// Enlaces de checkout reales directamente en href, sin redirecciones JS.
 const PLANES = {
   basico: { name: 'Plan Básico | 200 Mapas Mentales APH', amount: 5.90 },
   pro: { name: 'Plan Pro Completo | Mapas + Manuales + Videos APH', amount: 7.90 }
@@ -666,7 +672,7 @@ document.querySelectorAll('a.checkout-link[data-plan]').forEach(link => {
         value: plan.amount
       });
     }
-    // Navegación nativa del <a "https://accesohoy.site/mapas/href">, sin impedir la intervención de UTMify.
+    // Navegación nativa del enlace después de registrar el inicio del checkout.
   });
 });
 const dlg = document.getElementById('imageDialog');
